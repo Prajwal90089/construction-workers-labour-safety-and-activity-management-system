@@ -1,0 +1,17 @@
+# ── Core Airflow ─────────────────────────────────────────────────────────────
+apache-airflow>=2.8.0
+
+# ── Data processing ───────────────────────────────────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
+
+# ── Machine learning ──────────────────────────────────────────────────────────
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# ── Original project deps (YOLOv8 safety detection system) ───────────────────
+ultralytics>=8.0.0        # YOLOv8 model inference
+opencv-python>=4.8.0      # video / image processing
+Pillow>=10.0.0            # image utilities
+torch>=2.1.0              # PyTorch backend for YOLOv8
+torchvision>=0.16.0
